@@ -20,16 +20,16 @@
 <meta property="og:site_name" content="HSR Deep Cleaning Services" />
 <meta property="og:locale" content="en_IN" />
 <meta property="og:description" content="Professional deep cleaning for homes and offices in HSR Layout, Bangalore. Book in 30 seconds." />
-<meta property="og:image" content="assets/og-image.jpg" />
+<meta property="og:image" content="og-image.jpg" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Deep Cleaning Services in HSR Layout, Bangalore" />
 <meta name="twitter:description" content="Home, kitchen, bathroom, sofa and office deep cleaning. Open 24x7. Call +91 76768 38766." />
-<meta name="twitter:image" content="assets/og-image.jpg" />
-<link rel="icon" href="assets/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png" />
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
-<link rel="apple-touch-icon" href="assets/icon-180.png" />
+<meta name="twitter:image" content="og-image.jpg" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+<link rel="apple-touch-icon" href="icon-180.png" />
 <link rel="preconnect" href="https://images.unsplash.com" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -47,8 +47,8 @@
    "@id": "#business",
    "name": "HSR Deep Cleaning Services",
    "description": "Professional home, kitchen, bathroom, sofa, office and post-construction deep cleaning, plus home shifting, in HSR Layout and South Bangalore.",
-   "image": "assets/og-image.jpg",
-   "logo": "assets/icon-512.png",
+   "image": "og-image.jpg",
+   "logo": "icon-512.png",
    "telephone": "+917676838766",
    "priceRange": "₹₹",
    "currenciesAccepted": "INR",
@@ -129,7 +129,7 @@
      "name": "Electronic City, Bengaluru"
     }
    ],
-   "contactPoint": {
+   "contactPoint": [{
     "@type": "ContactPoint",
     "telephone": "+917676838766",
     "contactType": "customer service",
@@ -139,7 +139,12 @@
      "Kannada",
      "Hindi"
     ]
-   },
+   }, {
+    "@type": "ContactPoint",
+    "telephone": "+919743596316",
+    "contactType": "customer service",
+    "areaServed": "IN"
+   }],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Deep Cleaning Services",
@@ -437,6 +442,7 @@
   .nav-cta{display:flex;gap:18px;align-items:center}
   .nav-phone{display:flex;align-items:center;gap:10px;font-family:'Manrope';font-weight:700;color:var(--g900);font-size:.95rem}
   .nav-phone .ic{width:40px;height:40px;border-radius:50%;background:var(--g100);color:var(--g700);display:grid;place-items:center}
+  .nav-phone .alt-phone{margin-top:1px;font-size:.78rem;color:var(--g800);font-weight:700}
   .nav-phone small{display:block;font-size:.72rem;color:var(--muted);font-weight:600}
   .burger{display:none;background:none;border:0;cursor:pointer;color:var(--g900)}
   .burger .i{width:28px;height:28px}
@@ -728,7 +734,7 @@
 <header id="hdr">
   <div class="container nav">
     <a href="#home" class="logo">
-      <img class="logo-img" src="assets/logo-emblem.png" alt="HSR Deep Cleaning Services logo" width="56" height="56">
+      <img class="logo-img" src="logo-emblem.png" alt="HSR Deep Cleaning Services logo" width="56" height="56">
       <div>HSR Deep Cleaning<small>SERVICES</small></div>
     </a>
     <nav class="menu" id="menu">
@@ -743,7 +749,7 @@
     <div class="nav-cta">
       <a class="nav-phone js-call" href="#">
         <span class="ic"><svg class="i"><use href="#i-phone"/></svg></span>
-        <span><small>Call us anytime</small><span class="js-phone-text">+91 76768 38766</span></span>
+        <span><small>Call us anytime</small><span class="js-phone-text">+91 76768 38766</span><small class="alt-phone">+91 97435 96316</small></span>
       </a>
       <a class="btn btn-primary" href="#book">Book Now</a>
       <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><svg class="i"><use href="#i-menu"/></svg></button>
@@ -1025,7 +1031,7 @@
     </div>
     <div class="grid contact-grid">
       <div class="c-card reveal"><div class="ic"><svg class="i f"><use href="#i-wa"/></svg></div><h3>WhatsApp</h3><a class="js-wa" href="#">Chat with us instantly</a></div>
-      <div class="c-card reveal"><div class="ic"><svg class="i"><use href="#i-phone"/></svg></div><h3>Call Us</h3><a class="js-call js-phone-text" href="#">+91 76768 38766</a></div>
+      <div class="c-card reveal"><div class="ic"><svg class="i"><use href="#i-phone"/></svg></div><h3>Call Us</h3><a class="js-call js-phone-text" href="#">+91 76768 38766</a><br><a href="tel:+919743596316">+91 97435 96316</a></div>
       <div class="c-card reveal"><div class="ic"><svg class="i"><use href="#i-pin"/></svg></div><h3>Address</h3><p>HSR Layout, Sector 1,<br>Bengaluru, Karnataka 560102</p></div>
       <div class="c-card reveal"><div class="ic"><svg class="i"><use href="#i-clock"/></svg></div><h3>Working Hours</h3><p>Open 24 hours<br>All 7 days</p></div>
     </div>
@@ -1055,7 +1061,7 @@
   <div class="container">
     <div class="f-grid">
       <div>
-        <div class="logo"><span class="logo-tile"><img loading="lazy" decoding="async" src="assets/logo-emblem.png" alt="HSR Deep Cleaning Services logo" width="56" height="56"></span><div>HSR Deep Cleaning<small style="color:var(--lime)">SERVICES</small></div></div>
+        <div class="logo"><span class="logo-tile"><img loading="lazy" decoding="async" src="logo-emblem.png" alt="HSR Deep Cleaning Services logo" width="56" height="56"></span><div>HSR Deep Cleaning<small style="color:var(--lime)">SERVICES</small></div></div>
         <p class="about">Professional home, office and post-construction deep cleaning, plus home shifting, across South Bangalore.</p>
         <div class="social">
           <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-insta"/></svg></a>
@@ -1077,6 +1083,7 @@
         <ul>
           <li><svg class="i"><use href="#i-pin"/></svg>HSR Layout, Sector 1, Bengaluru 560102</li>
           <li><svg class="i"><use href="#i-phone"/></svg><a class="js-call js-phone-text" href="#">+91 76768 38766</a></li>
+          <li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+919743596316">+91 97435 96316</a></li>
           <li><svg class="i f"><use href="#i-wa"/></svg><a class="js-wa" href="#">WhatsApp Chat</a></li>
           <li><svg class="i"><use href="#i-clock"/></svg>Open 24 hours, all days</li>
         </ul>
