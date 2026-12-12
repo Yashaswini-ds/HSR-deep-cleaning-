@@ -1,0 +1,34 @@
+# robots.txt for HSR Deep Cleaning Services
+# Allow all search engines and AI answer engines to read the whole site.
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Replace YOUR-DOMAIN with your real web address once the site is live.
+Sitemap: https://YOUR-DOMAIN/sitemap.xml
